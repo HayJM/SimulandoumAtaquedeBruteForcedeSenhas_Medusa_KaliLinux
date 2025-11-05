@@ -1,0 +1,9 @@
+VirtualBox network notes (recomendado)
+- Criar duas VMs:
+  * Kali Linux
+  * Metasploitable2 (ou VM vulnerável) + DVWA (opcional)
+- Adaptar adaptadores:
+  * Host-only Adapter ou Internal Network para isolar laboratório
+  * Verificar IPs com `ifconfig`/`ip a` ou `arp -a`
+- Garantir snapshots antes de testes para reverter mudanças
+- Não expor VMs à rede externa sem necessidade

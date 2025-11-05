@@ -1,0 +1,62 @@
+# Sistema Operacional
+.DS_Store
+.directory
+desktop.ini
+Thumbs.db
+*~
+
+# IDEs e Editores
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.project
+.settings/
+*.swp
+*.swo
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+.temp/
+tmp/
+temp/
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.*.local
+
+# Arquivos de cache
+__pycache__/
+*.py[cod]
+.cache/
+
+# Arquivos de backup
+*.bak
+*.backup
+*backup/
+*.old
+
+# Arquivos de saída de testes
+output/
+results/
+*.result
+test-results/
+
+# Arquivos de crash e debug
+core
+core.*
+vgcore.*
+*.stackdump
+
+# Arquivos compilados ou binários
+*.exe
+*.out
+*.app
+*.so
+*.dll
+*.dylib
+
+# Arquivos específicos do projeto
+# Adicione aqui arquivos específicos que não devem ser versionados
